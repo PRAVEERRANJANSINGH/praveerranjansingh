@@ -1,63 +1,54 @@
 <div align="center">
 
-<img src="./assets/chrome-city.png" width="100%" alt="Retro-futuristic anime city at night" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=30&duration=3000&pause=1200&color=E6EDF3&center=true&vCenter=true&width=700&height=60&lines=PRAVEER+RANJAN+SINGH" alt="Praveer Ranjan Singh" />
 
-# PRAVEER RANJAN SINGH
+**MCA Student at BIT Mesra · Coding Enthusiast · Full-Stack Developer**
 
-**MCA @ BIT Mesra · Competitive Programmer · Full-Stack Developer**
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+software+from+the+ground+up;Exploring+backend+engineering+%26+AI;400%2B+DSA+problems+solved)
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=600&lines=I+enjoy+building+clean+and+useful+software;Exploring+backend+development+and+artificial+intelligence;Solving+one+DSA+problem+at+a+time" alt="About me" />
 
 </div>
 
 ---
 
-## `01 / SYSTEM PROFILE`
+### About
 
-- Studying MCA at BIT Mesra
-- Building full-stack apps with JavaScript and TypeScript
-- Practicing competitive programming in C++
-- Exploring backend engineering and AI
-
-## `02 / TECH STACK`
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-## `03 / GITHUB TELEMETRY`
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=PRAVEERRANJANSINGH&show_icons=true&bg_color=0B1220&title_color=38BDF8&text_color=C9D7E8&icon_color=7DD3FC&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PRAVEERRANJANSINGH&layout=compact&bg_color=0B1220&title_color=38BDF8&text_color=C9D7E8&hide_border=true)
-
-</div>
-
-## `04 / COMPETITIVE PROGRAMMING`
-
-<div align="center">
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-iamprs-0B1220?style=for-the-badge&logo=codeforces&logoColor=38BDF8)](https://codeforces.com/profile/iamprs)
-[![LeetCode](https://img.shields.io/badge/LeetCode-iamprs-0B1220?style=for-the-badge&logo=leetcode&logoColor=38BDF8)](https://leetcode.com/u/iamprs/)
-
-</div>
-
-## `05 / CONNECT`
-
-[LinkedIn](https://www.linkedin.com/in/praveer-ranjan-singh-52056a27a/) · [GitHub](https://github.com/PRAVEERRANJANSINGH)
+- MCA student at BIT Mesra with a strong interest in software development and problem-solving.
+- A coding enthusiast who enjoys turning ideas into practical and well-structured applications.
+- Engineering full-stack experiences and exploring intelligent systems.
 
 ---
 
+### Tech Stack
+
 <div align="center">
 
-`SYSTEM ONLINE // END OF PROFILE`
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,mongodb,git,docker&theme=dark&perline=9" alt="C++, Python, JavaScript, TypeScript, React, Node.js, MongoDB, Git, Docker" />
 
 </div>
+
+---
+
+
+### Competitive Programming
+
+<div align="center">
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-iamprs-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/iamprs)
+[![LeetCode](https://img.shields.io/badge/LeetCode-iamprs-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/iamprs/)
+
+</div>
+
+---
+
+### Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveer-ranjan-singh-52056a27a/)
+[![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/PRAVEERRANJANSINGH)
+
+</div>
+
+---
+
+<p align="center"><i>Always learning. Always building.</i></p>
